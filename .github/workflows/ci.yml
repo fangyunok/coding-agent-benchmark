@@ -1,0 +1,30 @@
+name: Public benchmark checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test the runner and report schema
+        run: python -m unittest discover -s tests -v
+      - name: Execute the reference solutions
+        run: python -m museum_bench run --submission reference
+      - name: Reproduce the published reports
+        run: python -m museum_bench export --check

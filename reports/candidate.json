@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "suite": "coding-agent-benchmark",
+  "version": "candidate",
+  "cases": [
+    {
+      "id": "loan_gaps",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    },
+    {
+      "id": "visit_peaks",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    },
+    {
+      "id": "tray_batches",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    },
+    {
+      "id": "gallery_hours",
+      "group": "repository",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    },
+    {
+      "id": "label_index",
+      "group": "repository",
+      "passed": false,
+      "detail": "4/5 项检查通过。rebuild — AssertionError 预期 []，实际 ['1']"
+    },
+    {
+      "id": "loan_desk",
+      "group": "repository",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "suite": "coding-agent-benchmark",
+  "version": "baseline",
+  "cases": [
+    {
+      "id": "loan_gaps",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    },
+    {
+      "id": "visit_peaks",
+      "group": "greenfield",
+      "passed": false,
+      "detail": "3/5 项检查通过。ties — AssertionError 预期 (4, [(2, 6), (8, 10)])，实际 (4, [(2, 6)])。plateaus — AssertionError 预期 (4, [(1, 7)])，实际 (4, [(1, 4)])"
+    },
+    {
+      "id": "tray_batches",
+      "group": "greenfield",
+      "passed": false,
+      "detail": "4/5 项检查通过。limits — AssertionError 预期 [['a', 'b'], ['c']]，实际 [['a', 'b', 'c']]"
+    },
+    {
+      "id": "gallery_hours",
+      "group": "repository",
+      "passed": false,
+      "detail": "4/5 项检查通过。rollover — AssertionError 预期 True，实际 False"
+    },
+    {
+      "id": "label_index",
+      "group": "repository",
+      "passed": false,
+      "detail": "3/5 项检查通过。unicode — AssertionError 预期 ['A']，实际 []。collisions — AssertionError 预期 ['A', 'Z']，实际 ['A']"
+    },
+    {
+      "id": "loan_desk",
+      "group": "repository",
+      "passed": true,
+      "detail": "5/5 项检查通过"
+    }
+  ]
+}
